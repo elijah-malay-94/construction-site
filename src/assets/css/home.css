@@ -1,0 +1,187 @@
+/* src/assets/css/home.css */
+
+/* --- Hero Section Styles --- */
+.hero-section {
+    position: relative;
+    height: 70vh; /* Viewport height for a large display area */
+    background-size: cover;
+    background-position: center;
+    color: white; /* Text color over the background */
+    display: flex;
+    align-items: center; /* Vertically center content */
+    padding: 0 5%;
+}
+
+/* Optional: Add a subtle dark overlay for better text readability */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.45); /* 45% black overlay */
+    z-index: 1; /* Place overlay behind content */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2; /* Ensure content is on top of the overlay */
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: #007bff; /* Primary blue button color */
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* src/assets/css/home.css */
+
+/* --- About Summary Section Styles --- */
+.about-summary-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 5%; /* Padding around the section */
+    background-color: #f7f7f7; /* Light background for contrast */
+}
+
+.summary-image-container {
+    flex: 1; /* Takes up approximately half the space */
+    min-width: 400px;
+}
+
+.summary-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Slightly rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.summary-content {
+    flex: 1.2; /* Takes up slightly more space for the text */
+}
+
+.summary-content h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.headman-icon {
+    color: #007bff; /* Accent color for the icon */
+    margin-right: 10px;
+    font-size: 2.5rem;
+}
+
+.summary-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1rem;
+}
+
+/* src/assets/css/home.css */
+
+/* --- Features Section Styles (Image Right) --- */
+.features-section {
+    display: flex;
+    align-items: flex-start; /* Align content to the top */
+    gap: 60px;
+    padding: 80px 5%;
+    background-color: white; 
+}
+
+.features-content {
+    flex: 1.2;
+    padding-right: 20px;
+}
+
+.features-image-container {
+    flex: 1;
+    min-width: 400px;
+}
+
+.features-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.intro-paragraph {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 30px;
+    border-left: 4px solid #007bff;
+    padding-left: 15px;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    color: #007bff;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.features-checklist {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns for the checklist */
+    gap: 25px;
+}
+
+.feature-item h3 {
+    display: flex;
+    align-items: flex-start;
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.check-icon {
+    color: green; /* Checkbox color */
+    margin-right: 10px;
+    font-size: 1.5rem;
+    padding-top: 3px;
+}
+
+.feature-item p {
+    font-size: 1rem;
+    color: #666;
+    padding-left: 30px; /* Aligns paragraph text under the title/icon */
+}
